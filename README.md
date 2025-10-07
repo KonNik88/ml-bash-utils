@@ -1,4 +1,6 @@
 # ML Bash Utils — Lightweight ML Automation with Bash
+[![Python](https://img.shields.io/badge/python-3.11-blue.svg)](https://www.python.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 
 A small portfolio-ready project that demonstrates how **Bash scripting** can automate typical **Data Science / ML engineering tasks**: training a model, evaluating it, logging metrics, monitoring system usage, and sending notifications.
 
