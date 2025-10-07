@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+
+# Virtual env
+.venv/
+env/
+venv/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs & outputs
+logs/
+*.log
+# If you want to keep JSON configs, prefer not to ignore all *.json globally.
+# Comment the next line if you store config JSONs at repo root.
+# *.json
+
+# Models
+models/
+*.joblib
+*.pkl
+
+# Data
+data/
+*.csv
+*.parquet
+
+# Misc
+.ipynb_checkpoints/
+.python-version
+.env
+*.env
